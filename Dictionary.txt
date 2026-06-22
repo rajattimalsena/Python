@@ -1,0 +1,11 @@
+a={
+    "name":"Hari",
+    "address":"Nepal",
+    "age":22,
+    "name":"Ram"
+}
+print(a)
+print(type(a))
+print(len(a))
+
+print(a["name"])
